@@ -1,0 +1,6 @@
+{
+  "name": "Tilawatify",
+  "description": "Your Complete Quran Companion — Beautiful recitations, meaningful Hifz progress, and instant playback for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

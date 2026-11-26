@@ -1,5 +1,8 @@
-export const OFFICIAL_APP_SCREENSHOT_SRC =
-  '/assets/aistudio/Screenshot_2026_1125_193149_4ccfed28.jpg';
+import { assetUrl } from '@/src/constants/assets';
+
+export const OFFICIAL_APP_SCREENSHOT_SRC = assetUrl(
+  'assets/aistudio/Screenshot_2026_1125_193149_4ccfed28.jpg',
+);
 
 export function PhoneShowcase() {
   return (

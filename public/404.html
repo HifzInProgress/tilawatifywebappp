@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tilawatify — Redirecting</title>
+    <script>
+      (function () {
+        var base = '/Tilawatify-Website';
+        var path = window.location.pathname || '/';
+        var route = path.indexOf(base) === 0 ? path.slice(base.length) : path;
+        if (!route || route === '') route = '/';
+        var search = window.location.search || '';
+        window.location.replace(base + '/#' + route + search);
+      })();
+    </script>
+  </head>
+  <body style="background:#0a111f;color:#dce5f0;font-family:sans-serif;padding:2rem;">
+    <p>Redirecting to Tilawatify…</p>
+  </body>
+</html>

@@ -1,3 +1,6 @@
+import heroBannerAsset from '@/src/assets/images/app_banner_1795710448321.jpg';
+import { assetUrl } from '@/src/constants/assets';
+
 export type ReciterStyle = 'Melodic' | 'Reflective' | 'Powerful';
 
 export interface Reciter {
@@ -24,7 +27,7 @@ export interface PreviewSurah {
   ayahs: number;
 }
 
-export const HERO_BANNER_IMAGE = '/src/assets/images/app_banner_1795710448321.jpg';
+export const HERO_BANNER_IMAGE = heroBannerAsset;
 
 export const RECITERS: Reciter[] = [
   {
@@ -35,7 +38,7 @@ export const RECITERS: Reciter[] = [
     style: 'Melodic',
     surahCount: 114,
     folder: 'mishary-alafasy/r1',
-    portrait: '/assets/aistudio/mishary__1__5d3fd771.webp',
+    portrait: assetUrl('assets/aistudio/mishary__1__5d3fd771.webp'),
     objectPosition: 'object-[50%_18%]',
     bio: 'Imam of the Grand Mosque in Kuwait, celebrated worldwide for crystal-clear tajwid, balanced pacing, and deeply lyrical cadences.',
     highlight: 'Clear articulation ideal for daily listening and memorization.',
@@ -48,7 +51,7 @@ export const RECITERS: Reciter[] = [
     style: 'Powerful',
     surahCount: 114,
     folder: 'abdulrahman-sudais/r1',
-    portrait: '/assets/aistudio/sudais_51510242.webp',
+    portrait: assetUrl('assets/aistudio/sudais_51510242.webp'),
     objectPosition: 'object-[50%_18%]',
     bio: 'Chief Imam of Masjid al-Haram in Makkah whose resonant, commanding voice has anchored Ramadan nights across generations.',
     highlight: 'Unmistakable Haramain presence with deep emotional gravity.',
@@ -61,7 +64,7 @@ export const RECITERS: Reciter[] = [
     style: 'Reflective',
     surahCount: 114,
     folder: 'maher-muaiqly/r1',
-    portrait: '/assets/aistudio/maher_e22ecdfa.webp',
+    portrait: assetUrl('assets/aistudio/maher_e22ecdfa.webp'),
     objectPosition: 'object-[50%_18%]',
     bio: 'Imam of Masjid al-Haram known for a calm, unhurried cadence that gently invites contemplation and stillness of heart.',
     highlight: 'Measured, tranquil rhythm suited for quiet reflection.',
@@ -74,7 +77,7 @@ export const RECITERS: Reciter[] = [
     style: 'Powerful',
     surahCount: 114,
     folder: 'yasser-dosari/r1',
-    portrait: '/assets/aistudio/bbd79c92c9b89eb5ea84ac1f95bf5406_2792d3d3.jpg',
+    portrait: assetUrl('assets/aistudio/bbd79c92c9b89eb5ea84ac1f95bf5406_2792d3d3.jpg'),
     objectPosition: 'object-[50%_32%]',
     bio: 'Imam of Masjid al-Haram whose expressive vocal shifts bring the dramatic weight and mercy of each Surah into sharp focus.',
     highlight: 'Rich vocal depth with deeply moving transitions.',
@@ -87,7 +90,7 @@ export const RECITERS: Reciter[] = [
     style: 'Reflective',
     surahCount: 114,
     folder: 'saad-ghamdi/r1',
-    portrait: '/assets/aistudio/b8751c3006139f004c4a530030598ea4_5e60aa2b.jpg',
+    portrait: assetUrl('assets/aistudio/b8751c3006139f004c4a530030598ea4_5e60aa2b.jpg'),
     objectPosition: 'object-[50%_20%]',
     bio: 'Renowned scholar and reciter whose warm, even-tempered recitation has been a steady companion for students of Hifz for decades.',
     highlight: 'Warm, steady phrasing trusted for Hifz revision.',
@@ -100,7 +103,7 @@ export const RECITERS: Reciter[] = [
     style: 'Reflective',
     surahCount: 114,
     folder: 'hani-rifai/r1',
-    portrait: '/assets/aistudio/tilawatify-logo-transparent_88143607.png',
+    portrait: assetUrl('assets/aistudio/tilawatify-logo-transparent_88143607.png'),
     objectPosition: 'object-center',
     isLogoFallback: true,
     bio: 'Jeddah-based imam known for a tender, heartfelt delivery that lends itself naturally to late-night prayer and quiet contemplation.',
@@ -114,7 +117,7 @@ export const RECITERS: Reciter[] = [
     style: 'Melodic',
     surahCount: 114,
     folder: 'abdulbasit-abdulsamad/r3',
-    portrait: '/assets/aistudio/1706b48bc7d9f15b100008898306be44_1eb41502.jpg',
+    portrait: assetUrl('assets/aistudio/1706b48bc7d9f15b100008898306be44_1eb41502.jpg'),
     objectPosition: 'object-[50%_24%]',
     bio: 'One of the most revered voices of the twentieth century, honored for breathtaking breath control and timeless classical Egyptian maqamat.',
     highlight: 'Timeless classical mastery preserved in full clarity.',

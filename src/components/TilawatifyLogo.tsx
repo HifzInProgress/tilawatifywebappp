@@ -1,5 +1,8 @@
-export const OFFICIAL_LOGO_SRC =
-  '/assets/aistudio/tilawatify-logo-transparent_88143607.png';
+import { assetUrl } from '@/src/constants/assets';
+
+export const OFFICIAL_LOGO_SRC = assetUrl(
+  'assets/aistudio/tilawatify-logo-transparent_88143607.png',
+);
 
 interface TilawatifyLogoProps {
   size?: number;
